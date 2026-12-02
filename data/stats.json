@@ -1,386 +1,386 @@
 {
  "vercel/next.js": {
   "v": "16.4.6",
-  "stars": 143759
+  "stars": 143903
  },
  "TanStack/router": {
-  "v": "1.169.7",
-  "stars": 15381
+  "v": "1.170.0",
+  "stars": 15411
  },
  "withastro/astro": {
-  "v": "7.4.13",
-  "stars": 64259
+  "v": "7.4.14",
+  "stars": 64395
  },
  "sveltejs/kit": {
   "v": "3.4.1",
-  "stars": 20929
+  "stars": 20933
  },
  "tailwindlabs/tailwindcss": {
   "v": "4.3.5",
-  "stars": 98875
+  "stars": 99061
  },
  "shadcn-ui/ui": {
   "v": "4.23.1",
-  "stars": 129247
+  "stars": 129678
  },
  "assistant-ui/assistant-ui": {
   "v": "0.15.38",
-  "stars": 13453
+  "stars": 13500
  },
  "CopilotKit/CopilotKit": {
-  "v": "1.90.2",
-  "stars": 39014
+  "v": "1.91.0",
+  "stars": 39081
  },
  "vercel/ai": {
-  "v": "7.0.183",
-  "stars": 28252
+  "v": "7.0.187",
+  "stars": 28323
  },
  "TanStack/ai": {
-  "v": "1.8.0",
-  "stars": 3392
+  "v": "1.11.0",
+  "stars": 3398
  },
  "pydantic/pydantic-ai": {
-  "v": "2.76.0",
-  "stars": 21427
+  "v": "2.77.0",
+  "stars": 21487
  },
  "langchain-ai/langgraph": {
-  "v": "1.2.24",
-  "stars": 45506
+  "v": "1.2.25",
+  "stars": 45674
  },
  "langchain-ai/langgraphjs": {
-  "v": "1.7.5",
-  "stars": 3430
+  "v": "1.7.6",
+  "stars": 3436
  },
  "langchain-ai/deepagents": {
-  "v": "0.7.42",
-  "stars": 31643
+  "v": "0.7.44",
+  "stars": 31728
  },
  "mastra-ai/mastra": {
   "v": "1.86.0",
-  "stars": 29858
+  "stars": 29948
  },
  "openai/openai-agents-python": {
-  "v": "0.26.0",
-  "stars": 30901
+  "v": "0.26.2",
+  "stars": 30976
  },
  "anthropics/claude-agent-sdk-python": {
   "v": "0.2.189",
-  "stars": 8656
+  "stars": 8684
  },
  "google/adk-python": {
   "v": "2.15.1",
-  "stars": 22370
+  "stars": 22471
  },
  "cloudflare/agents": {
   "v": "0.34.1",
-  "stars": 6161
+  "stars": 6205
  },
  "agno-agi/agno": {
   "v": "3.2.1",
-  "stars": 43325
+  "stars": 43356
  },
  "huggingface/smolagents": {
   "v": "1.26.0",
-  "stars": 30568
+  "stars": 30620
  },
  "crewAIInc/crewAI": {
-  "v": "1.15.45",
-  "stars": 61325
+  "v": "1.15.47",
+  "stars": 61415
  },
  "stanfordnlp/dspy": {
   "v": "3.5.0",
-  "stars": 39260
+  "stars": 39333
  },
  "modelcontextprotocol/typescript-sdk": {
   "v": "1.32.2",
-  "stars": 13831
+  "stars": 13855
  },
  "ag-ui-protocol/ag-ui": {
   "v": "1.0.5",
-  "stars": 21921
+  "stars": 22395
  },
  "a2aproject/A2A": {
-  "v": "1.3.1",
-  "stars": 26711
+  "v": "1.4.0",
+  "stars": 26774
  },
  "anthropics/skills": {
   "v": "",
-  "stars": 201330
+  "stars": 203264
  },
  "vercel/workflow": {
-  "v": "5.8.0",
-  "stars": 2537
+  "v": "5.8.2",
+  "stars": 2553
  },
  "triggerdotdev/trigger.dev": {
-  "v": "4.8.10",
-  "stars": 16834
+  "v": "4.9.0",
+  "stars": 16858
  },
  "inngest/inngest": {
   "v": "4.27.0",
-  "stars": 6081
+  "stars": 6094
  },
  "temporalio/temporal": {
   "v": "1.27.0",
-  "stars": 24634
+  "stars": 24820
  },
  "restatedev/restate": {
   "v": "1.18.4",
-  "stars": 4752
+  "stars": 4767
  },
  "dbos-inc/dbos-transact-py": {
   "v": "3.7.0",
-  "stars": 1706
+  "stars": 1712
  },
  "e2b-dev/E2B": {
-  "v": "2.66.0",
-  "stars": 15036
+  "v": "2.67.1",
+  "stars": 15097
  },
  "browser-use/browser-use": {
   "v": "1.0.9",
-  "stars": 122208
+  "stars": 122510
  },
  "browserbase/stagehand": {
   "v": "4.5.0",
-  "stars": 26166
+  "stars": 26216
  },
  "vercel-labs/agent-browser": {
   "v": "0.45.0",
-  "stars": 54274
+  "stars": 54985
  },
  "ChromeDevTools/chrome-devtools-mcp": {
   "v": "1.14.0",
-  "stars": 59583
+  "stars": 60091
  },
  "firecrawl/firecrawl": {
-  "v": "4.54.0",
-  "stars": 211416
+  "v": "4.57.0",
+  "stars": 214552
  },
  "docling-project/docling": {
-  "v": "2.154.0",
-  "stars": 71137
+  "v": "2.155.0",
+  "stars": 71287
  },
  "livekit/agents": {
   "v": "1.9.0",
-  "stars": 15366
+  "stars": 15432
  },
  "mem0ai/mem0": {
   "v": "2.2.1",
-  "stars": 69542
+  "stars": 69885
  },
  "getzep/graphiti": {
   "v": "0.32.1",
-  "stars": 33142
+  "stars": 33232
  },
  "letta-ai/letta": {
   "v": "0.34.12",
-  "stars": 25567
+  "stars": 25616
  },
  "topoteretes/cognee": {
   "v": "1.6.11",
-  "stars": 33671
+  "stars": 33788
  },
  "honojs/hono": {
   "v": "4.13.23",
-  "stars": 33118
+  "stars": 33209
  },
  "fastapi/fastapi": {
   "v": "0.165.0",
-  "stars": 105103
+  "stars": 105164
  },
  "supabase/supabase": {
-  "v": "2.119.2",
-  "stars": 115613
+  "v": "2.120.0",
+  "stars": 115738
  },
  "get-convex/convex-backend": {
   "v": "1.51.0",
-  "stars": 12816
+  "stars": 12824
  },
  "drizzle-team/drizzle-orm": {
   "v": "0.45.4",
-  "stars": 36423
+  "stars": 36486
  },
  "prisma/prisma": {
   "v": "8.0.0-rc.36",
-  "stars": 47775
+  "stars": 47814
  },
  "electric-sql/pglite": {
-  "v": "0.6.0",
-  "stars": 16383
+  "v": "0.6.1",
+  "stars": 16397
  },
  "better-auth/better-auth": {
-  "v": "1.7.28",
-  "stars": 30909
+  "v": "1.7.29",
+  "stars": 30954
  },
  "pgvector/pgvector": {
   "v": "",
-  "stars": 23843
+  "stars": 23893
  },
  "timescale/pg_vectorsearch": {
   "v": "v0.2.0",
-  "stars": 456
+  "stars": 459
  },
  "qdrant/qdrant": {
   "v": "1.20.0",
-  "stars": 35742
+  "stars": 35843
  },
  "lancedb/lancedb": {
-  "v": "0.41.0",
-  "stars": 11997
+  "v": "0.42.1",
+  "stars": 12019
  },
  "weaviate/weaviate": {
-  "v": "4.25.0",
-  "stars": 16970
+  "v": "4.25.1",
+  "stars": 16975
  },
  "milvus-io/milvus": {
-  "v": "3.0.3",
-  "stars": 46751
+  "v": "3.0.4",
+  "stars": 46779
  },
  "chroma-core/chroma": {
   "v": "1.5.9",
-  "stars": 29797
+  "stars": 29814
  },
  "run-llama/llama_index": {
   "v": "0.14.26",
-  "stars": 53025
+  "stars": 53098
  },
  "BerriAI/litellm": {
-  "v": "1.111.0",
-  "stars": 64023
+  "v": "1.112.0",
+  "stars": 64275
  },
  "Portkey-AI/gateway": {
   "v": "1.15.2",
-  "stars": 13458
+  "stars": 13471
  },
  "ggml-org/llama.cpp": {
   "v": "v1.1.0",
-  "stars": 136500
+  "stars": 136944
  },
  "ollama/ollama": {
-  "v": "v0.40.18",
-  "stars": 188302
+  "v": "v0.40.19",
+  "stars": 188769
  },
  "vllm-project/vllm": {
   "v": "0.34.0",
-  "stars": 97698
+  "stars": 97982
  },
  "sgl-project/sglang": {
-  "v": "0.5.23",
-  "stars": 39130
+  "v": "1.0.0",
+  "stars": 39271
  },
  "ml-explore/mlx-lm": {
   "v": "0.32.2",
-  "stars": 7775
+  "stars": 7811
  },
  "unslothai/unsloth": {
-  "v": "2026.11.12",
-  "stars": 80350
+  "v": "2026.11.13",
+  "stars": 80604
  },
  "langfuse/langfuse": {
   "v": "3.39.2",
-  "stars": 37922
+  "stars": 38082
  },
  "comet-ml/opik": {
-  "v": "2.3.7",
-  "stars": 23522
+  "v": "2.4.1",
+  "stars": 23537
  },
  "Arize-ai/phoenix": {
   "v": "22.1.0",
-  "stars": 12456
+  "stars": 12514
  },
  "pydantic/logfire": {
-  "v": "6.0.1",
-  "stars": 4570
+  "v": "6.1.0",
+  "stars": 4575
  },
  "getsentry/sentry": {
-  "v": "11.19.0",
-  "stars": 45891
+  "v": "11.22.0",
+  "stars": 45909
  },
  "promptfoo/promptfoo": {
   "v": "0.126.0",
-  "stars": 27746
+  "stars": 27902
  },
  "anthropics/claude-code": {
-  "v": "2.1.332",
-  "stars": 157289
+  "v": "2.1.334",
+  "stars": 157790
  },
  "openai/codex": {
   "v": "0.172.0",
-  "stars": 136657
+  "stars": 137011
  },
  "anomalyco/opencode": {
   "v": "1.19.6",
-  "stars": 229569
+  "stars": 230481
  },
  "earendil-works/pi": {
-  "v": "v1.6.1",
-  "stars": 124250
+  "v": "v1.7.0",
+  "stars": 125098
  },
  "google-gemini/gemini-cli": {
   "v": "0.71.1",
-  "stars": 109232
+  "stars": 109497
  },
  "QwenLM/qwen-code": {
-  "v": "0.28.7",
-  "stars": 30979
+  "v": "0.29.2",
+  "stars": 31075
  },
  "cline/cline": {
   "v": "v4.1.28",
-  "stars": 71948
+  "stars": 72031
  },
  "Kilo-Org/kilocode": {
   "v": "v7.8.40",
-  "stars": 28143
+  "stars": 28176
  },
  "deepseek-ai/deepseek-harness": {
   "v": "",
-  "stars": 287954
+  "stars": 289719
  },
  "obra/superpowers": {
   "v": "v7.0.2",
-  "stars": 328040
+  "stars": 330590
  },
  "mattpocock/skills": {
   "v": "v1.3.2",
-  "stars": 334067
+  "stars": 337177
  },
  "GoogleChrome/modern-web-guidance": {
-  "v": "v1.0.2",
-  "stars": 26962
+  "v": "v1.0.3",
+  "stars": 28385
  },
  "libracoder/kiri": {
-  "v": "v0.2.2",
-  "stars": 13974
+  "v": "v0.3.0",
+  "stars": 15105
  },
  "orbstack/orbstack": {
   "v": "",
-  "stars": 9625
+  "stars": 9643
  },
  "abiosoft/colima": {
   "v": "v0.10.3",
-  "stars": 31859
+  "stars": 31896
  },
  "containers/podman": {
   "v": "v6.2.1",
-  "stars": 33407
+  "stars": 33441
  },
  "coollabsio/coolify": {
-  "v": "v4.7.9",
-  "stars": 66659
+  "v": "v4.7.10",
+  "stars": 67471
  },
  "oven-sh/bun": {
   "v": "1.4.5",
-  "stars": 97021
+  "stars": 97146
  },
  "astral-sh/uv": {
-  "v": "0.13.10",
-  "stars": 92754
+  "v": "0.13.12",
+  "stars": 92839
  },
  "biomejs/biome": {
   "v": "2.6.9",
-  "stars": 26231
+  "stars": 26289
  },
  "vitest-dev/vitest": {
   "v": "5.1.2",
-  "stars": 17494
+  "stars": 17580
  }
 }
